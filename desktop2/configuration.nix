@@ -1,3 +1,4 @@
+# vim:sw=2
 # Edit this configuration file to define what should be installed on
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
@@ -97,7 +98,10 @@ in
     isNormalUser = true;
     initialPassword = "dont4get2change";
     group = "lizzie";
-    extraGroups = [ "wheel" ]; # Enable ‘sudo’ for the user.
+    extraGroups = [
+      "wheel" # Enable ‘sudo’ for the user.
+      config.hardware.i2c.group
+    ];
     packages = with pkgs; [
       tree
       git
@@ -168,6 +172,7 @@ in
 
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
+  services.ddccontrol.enable = true;
 
   # Open ports in the firewall.
   networking.firewall.allowedTCPPorts = [ 3389 ];
