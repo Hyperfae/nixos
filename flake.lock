@@ -53,29 +53,13 @@
         "type": "github"
       }
     },
-    "nixpkgs-alcom": {
-      "locked": {
-        "lastModified": 1793110635,
-        "narHash": "sha256-dhoW6VgFWlaodSY5jrBn+CF2FLmaUvDVgM7+C7T2+NM=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "31ecbaca1bdefa45dffc409f0250bd8039ea0010",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "31ecbaca1bdefa45dffc409f0250bd8039ea0010",
-        "type": "github"
-      }
-    },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1794042290,
-        "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
+        "lastModified": 1795234589,
+        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
+        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
         "type": "github"
       },
       "original": {
@@ -106,7 +90,6 @@
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
         "nixpkgs-2411": "nixpkgs-2411",
-        "nixpkgs-alcom": "nixpkgs-alcom",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nixpkgs-wine": "nixpkgs-wine",
         "septabee": "septabee"
@@ -119,11 +102,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793668661,
-        "narHash": "sha256-gpa/T65EaG4Eqz7+DXZm6CU9ZAKoO996mCPhux+ZoxU=",
+        "lastModified": 1794860575,
+        "narHash": "sha256-eo/KaWPGBGdRsGUNJCQrinRHmfe1Jq/03mA0qvkKIns=",
         "owner": "Ap6661",
         "repo": "septabee-flake",
-        "rev": "2f7033f0096f5876f779fd836f2c648e64a2d207",
+        "rev": "4852e0f335cfcea7b627987f06e487eaa075e4db",
         "type": "github"
       },
       "original": {

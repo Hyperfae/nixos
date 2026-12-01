@@ -103,7 +103,7 @@ in
       git
       lazygit
       unityhub
-      mypkgs.pinned-versions.alcom
+      alcom
       wineWow64Packages.stagingFull
       tiled
       wl-clipboard
