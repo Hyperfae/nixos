@@ -125,5 +125,8 @@
       tiled = pkgs-unstable.libsForQt5.callPackage ./packages/tiled-master.nix {};
       love = pkgs-unstable.callPackage ./packages/love.nix {inherit system;};
     }));
+    devShells = forAllSystems ({system, pkgs, pkgs-unstable}: {
+      vulkan = pkgs-unstable.callPackage ./devshells/vulkan.nix {};
+    });
   };
 }
