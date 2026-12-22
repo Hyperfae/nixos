@@ -104,8 +104,8 @@ in
     ];
     packages = with pkgs; [
       tree
-      git
       lazygit
+      imhex
       unityhub
       alcom
       wineWow64Packages.stagingFull
@@ -143,14 +143,22 @@ in
   programs.zsh.enable = true;
   programs.partition-manager.enable = true;
   programs.septabee.enable = true;
+  programs.kde-pim = {
+    enable = true;
+    kontact = true;
+    kmail = true;
+  };
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = (with pkgs; [
     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
     wget
+    git
     neovim
     ripgrep
+    kdePackages.kaccounts-providers
+    kdePackages.kaccounts-integration
   ]) ++ (with mypkgs; [
     love
   ]);
